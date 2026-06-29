@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Aura Productivity",
+  "description": "An artistic and highly interactive productivity planner and focus dashboard featuring AI prioritization, habits tracking, focus score, autonomous logging, and proactive smart recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
